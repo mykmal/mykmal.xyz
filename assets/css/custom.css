@@ -1,0 +1,4 @@
+/* Enlarge the homepage profile picture by 50% (Congo default: w-36 = 9rem). */
+.w-36.rounded-full {
+  width: 13.5rem;
+}
